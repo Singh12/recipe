@@ -1,28 +1,99 @@
-[# Rapp
+# Recipe App | Angular
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 1.7.4.
+An Angular-based frontend application developed using
+TypeScript, HTML, CSS, and JavaScript.
 
-## Development server
+## About the Project
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+This repository contains an Angular application created
+as part of my frontend development practice.
 
-## Code scaffolding
+The project demonstrates working with the Angular
+framework and organizing a web application using
+Angular's project structure.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Technology Stack
 
-## Build
+- Angular
+- TypeScript
+- HTML5
+- CSS3
+- JavaScript
+- Angular CLI
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `-prod` flag for a production build.
+## Project Structure
 
-## Running unit tests
+The repository includes:
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- `src/` - Application source code
+- `e2e/` - End-to-end testing setup
+- `package.json` - Dependencies and npm scripts
+- `angular-cli.json` - Angular CLI configuration
 
-## Running end-to-end tests
+## Getting Started
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
+### Prerequisites
 
-## Further help
+Install Node.js and npm.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
-](https://github.com/singh12)
+Note: This project was generated using Angular CLI 1.7.4.
+It uses an older Angular toolchain, so compatibility with
+current Node.js versions has not been verified.
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Singh12/recipe.git
+```
+
+Navigate to the project:
+
+```bash
+cd recipe
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm start
+```
+
+If the project does not define an npm start script,
+check package.json for the available commands.
+
+The original Angular CLI setup also documents:
+
+```bash
+ng serve
+```
+
+Open:
+
+http://localhost:4200/
+
+## Testing
+
+The original project includes configurations for
+Karma and Protractor.
+
+The following commands are documented in the
+original Angular CLI README:
+
+```bash
+ng test
+ng e2e
+```
+
+Testing compatibility has not been verified.
+
+## Screenshots
+
+Add screenshots of the running application here.
